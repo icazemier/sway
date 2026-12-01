@@ -1,3 +1,11 @@
+## 2.4.0
+
+### Minor Changes
+
+- 355edc7: chore(deps): dependency updates @changesets/cli ^3.0.3->^3.1.0, @types/node ^26.6.6->^26.6.11, @vitest/coverage-v8 ^5.1.0->^5.1.2, eslint ^10.14.0->^10.16.0, eslint-config-prettier ^10.1.8->^10.1.9, typescript-eslint ^8.72.1->^8.74.0, vitest ^5.1.0->^5.1.2
+
+  Applied and verified by the Hatchet dependency-update flow.
+
 ## 2.4.0-beta.0
 
 ### Minor Changes
