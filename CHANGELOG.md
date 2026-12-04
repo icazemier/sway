@@ -1,3 +1,11 @@
+## 2.4.1
+
+### Patch Changes
+
+- 99b0b06: fix(security): security fixes cross-spawn 7.0.6->7.1.0, minimatch 11.0.5->11.0.8
+
+  Applied and verified by the Hatchet security flow.
+
 ## 2.4.1-beta.0
 
 ### Patch Changes
