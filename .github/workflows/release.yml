@@ -104,7 +104,18 @@ jobs:
       # lockfile. Merging into a release branch publishes; the bump itself is
       # landed by the step below.
       - name: Apply pending changesets
-        run: npm run release:version
+        run: |
+          set -euo pipefail
+          if ! npm run release:version; then
+            pending=$(find .changeset -maxdepth 1 -type f -name '*.md' \
+              ! -name '.*' ! -iname 'README.md' \
+              ! -name 'AGENTS.md' ! -name 'CLAUDE.md' ! -name 'GEMINI.md' | wc -l)
+            if [ "$pending" -eq 0 ]; then
+              echo "No pending changesets; nothing to version."
+              exit 0
+            fi
+            exit 1
+          fi
 
       # The bump reaches the branch through a pull request rather than a direct
       # push, because the branch requires one and GitHub does not let a personal
