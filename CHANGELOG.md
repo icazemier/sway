@@ -1,3 +1,11 @@
+## 2.5.1-beta.0
+
+### Patch Changes
+
+- 38ec8ec: chore(deps): dependency updates eslint-config-prettier ^10.1.9->^10.2.0
+
+  Applied and verified by the Hatchet dependency-update flow.
+
 ## 2.5.0
 
 ### Minor Changes
