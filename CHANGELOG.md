@@ -1,3 +1,11 @@
+## 2.5.1-beta.1
+
+### Patch Changes
+
+- 8d4319d: chore(deps): dependency updates @types/node ^26.6.11->^26.6.12
+
+  Applied and verified by the Hatchet dependency-update flow.
+
 ## 2.5.1-beta.0
 
 ### Patch Changes
