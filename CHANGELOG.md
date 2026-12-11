@@ -1,3 +1,27 @@
+## 2.5.1-beta.2
+
+### Patch Changes
+
+- c44b488: chore(deps): dependency updates eslint ^10.16.0->^10.17.0
+
+  Applied and verified by the Hatchet dependency-update flow.
+
+## 2.5.1-beta.1
+
+### Patch Changes
+
+- 8d4319d: chore(deps): dependency updates @types/node ^26.6.11->^26.6.12
+
+  Applied and verified by the Hatchet dependency-update flow.
+
+## 2.5.1-beta.0
+
+### Patch Changes
+
+- 38ec8ec: chore(deps): dependency updates eslint-config-prettier ^10.1.9->^10.2.0
+
+  Applied and verified by the Hatchet dependency-update flow.
+
 ## 2.5.0
 
 ### Minor Changes

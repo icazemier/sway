@@ -1,7 +1,7 @@
 {
   "name": "@icazemier/sway",
   "private": false,
-  "version": "2.5.0",
+  "version": "2.5.1-beta.2",
   "type": "module",
   "description": "Adaptive concurrent task runner — like Promise.all() with latency-based concurrency control",
   "contributors": [
@@ -65,7 +65,9 @@
     "pre-mode": "node ./scripts/pre-mode.mjs",
     "release:version": "npm run pre-mode && changeset version && npm install --package-lock-only",
     "release": "npm run pre-mode && changeset publish",
-    "publish:jsr": "jsr publish --allow-dirty"
+    "release:retry": "node ./scripts/release-retry.mjs",
+    "publish:jsr": "jsr publish --allow-dirty",
+    "publish:jsr:retry": "node ./scripts/jsr-publish-retry.mjs"
   },
   "repository": {
     "type": "git",
@@ -83,10 +85,10 @@
   "devDependencies": {
     "@changesets/cli": "^3.1.0",
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
-    "eslint": "^10.16.0",
-    "eslint-config-prettier": "^10.1.9",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "jsr": "^0.16.1",
     "typedoc": "^0.28.20",
