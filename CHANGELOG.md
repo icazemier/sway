@@ -1,3 +1,11 @@
+## 2.5.1-beta.2
+
+### Patch Changes
+
+- c44b488: chore(deps): dependency updates eslint ^10.16.0->^10.17.0
+
+  Applied and verified by the Hatchet dependency-update flow.
+
 ## 2.5.1-beta.1
 
 ### Patch Changes
