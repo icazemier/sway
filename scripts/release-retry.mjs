@@ -27,7 +27,9 @@ const JITTER_MS = [15_000, 30_000];
 
 const waitWithJitter = async (index) => {
   const ms = BACKOFF_MS[index] + Math.floor(Math.random() * JITTER_MS[index]);
-  log(`publish-retry: waiting ${Math.round(ms / 1000)}s before attempt ${index + 2}`);
+  log(
+    `publish-retry: waiting ${Math.round(ms / 1000)}s before attempt ${index + 2}`
+  );
   await sleep(ms);
 };
 
@@ -41,7 +43,9 @@ for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
   }
 
   if (attempt === ATTEMPTS) {
-    error(`publish-retry: publish failed ${ATTEMPTS} attempts — reporting failure`);
+    error(
+      `publish-retry: publish failed ${ATTEMPTS} attempts — reporting failure`
+    );
     process.exit(result.status ?? 1);
   }
 

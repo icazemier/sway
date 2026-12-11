@@ -58,12 +58,12 @@ for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
   }
 
   log(
-    `jsr-publish-retry: attempt ${attempt} failed (exit ${status}) — checking whether the version is already served`,
+    `jsr-publish-retry: attempt ${attempt} failed (exit ${status}) — checking whether the version is already served`
   );
 
   if (bothRegistriesServeIt(FAST_RETRIES, FAST_RETRY_DELAY_MS)) {
     log(
-      'jsr-publish-retry: both registries already serve this version — the CLI failure was cosmetic, treating the publish as done',
+      'jsr-publish-retry: both registries already serve this version — the CLI failure was cosmetic, treating the publish as done'
     );
     process.exit(0);
   }
@@ -78,13 +78,13 @@ for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
   // registry evidence, not the exit code.
   if (bothRegistriesServeIt()) {
     log(
-      'jsr-publish-retry: both registries serve this version after the full window — treating the publish as done',
+      'jsr-publish-retry: both registries serve this version after the full window — treating the publish as done'
     );
     process.exit(0);
   }
 
   error(
-    `jsr-publish-retry: JSR publish failed ${ATTEMPTS} attempts and the version is not served by both registries — reporting failure`,
+    `jsr-publish-retry: JSR publish failed ${ATTEMPTS} attempts and the version is not served by both registries — reporting failure`
   );
   process.exit(1);
 }
