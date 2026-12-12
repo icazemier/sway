@@ -1,3 +1,11 @@
+## 2.5.2-beta.0
+
+### Patch Changes
+
+- c92403c: chore(deps): dependency updates @changesets/cli ^3.1.0->^3.2.0
+
+  Applied and verified by the Hatchet dependency-update flow.
+
 ## 2.5.1
 
 ### Patch Changes
