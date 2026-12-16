@@ -1,3 +1,11 @@
+## 2.5.2-beta.2
+
+### Patch Changes
+
+- f776d26: fix(security): security fixes semver 7.8.5->7.8.6
+
+  Applied and verified by the Hatchet security flow.
+
 ## 2.5.2-beta.1
 
 ### Patch Changes
