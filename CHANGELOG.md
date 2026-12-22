@@ -1,3 +1,11 @@
+## 2.5.2-beta.3
+
+### Patch Changes
+
+- 3b42ea1: chore(deps): dependency updates typescript-eslint ^8.76.0->^8.77.0
+
+  Applied and verified by the Hatchet dependency-update flow.
+
 ## 2.5.2-beta.2
 
 ### Patch Changes
