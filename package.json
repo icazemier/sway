@@ -88,7 +88,7 @@
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.2.0",
+    "eslint-config-prettier": "^10.3.0",
     "eslint-plugin-prettier": "^5.5.7",
     "jsr": "^0.16.1",
     "typedoc": "^0.28.20",
